@@ -1,0 +1,6 @@
+Invoice ID,Client,Service,Amount (PKR),Paid (PKR),Status
+PG-1001,Ayesha Creative Studio,Brand identity design,185000,185000,Paid
+PG-1002,Northstar Media,Social media services,240000,240000,Paid
+PG-1003,Oliver Tech Ltd,Website development,320000,0,Pending
+PG-1004,PixelWorks Agency,UI UX project,150000,60000,Partially paid
+PG-1005,BrightPath Consulting,Automation services,275000,0,Under review
